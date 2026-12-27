@@ -36,6 +36,8 @@ The intended functionality includes contactless interaction with a digital portf
 
 **Schematics**
 
+<img width="890" height="583" alt="image" src="https://github.com/user-attachments/assets/b6720f8c-d7bd-42de-b191-c9561d068a1a" />
+
 
 **3D render**
 
